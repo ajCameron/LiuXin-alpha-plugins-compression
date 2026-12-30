@@ -1,0 +1,48 @@
+{
+  "cases": 500,
+  "findings": 0,
+  "outcomes": {
+    "rejected": 406,
+    "accepted": 94
+  },
+  "elapsed_seconds": 318.68968157999916,
+  "seed": 20261216,
+  "platform": "Linux-6.18.33.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.14.11 (main, Dec 11 2026, 14:43:08) [Clang 23.1.3 ]",
+  "versions": {
+    "liuxin-alpha-plugins": "0.2.0",
+    "pycdlib": "1.23.0",
+    "hypothesis": "6.175.0"
+  },
+  "sha256": {
+    "implementation": {
+      "__init__.py": "c1beefb14d365db0e66ea045f7de8c25195437af0cdcb0c4d61e1689d2516e2e",
+      "_extraction.py": "1957dd21daf9aaefac85cb8a7bc7ea74a65d248b76c78030301d1994d3f24767",
+      "_iso_guard.py": "7a89feb33c62d982f0a6c0ab034936f5afe5de5c7651f3bb035849cfea7022a7",
+      "_paths.py": "3d35b1a5d06d49c31deb58d1324efb00ff164d0d514038af77386a8f2d06ee81",
+      "_windows.py": "c88c79c6d3d2e8d256ceb7a6b563895eca1bb70c1e015d52dbd6b611b7622739",
+      "common.py": "74e0520fa9825b1ff141b5c82cfbf33eca0a7bc9a463e68ff94069cd0421c183",
+      "iso.py": "ee2fab61203b835799198ecac241bcda592d531ae3bbf41502446c4ae2bcd179",
+      "models.py": "44f9a3afd28c1da4e0061a3402aec989053e78fd0d066dfb1063bae2eb9e322a",
+      "streams.py": "ab4eecfe05cee1e149ed7f4561106afbc279ca3a93f150f791f8ed825d6f2596",
+      "tar.py": "0727cc3331110dbbc2cb5cf71ba1bc2b675a2b8195367b72a2b0c18de14702c0",
+      "zip.py": "c245811f311bf22b8e88e9b4b16d09441d82029d6fedcfb575cfdc73ebaf9eea"
+    },
+    "harness": {
+      "__init__.py": "e7e67bf8f2868816ba2ab870508d4e93cd1685987ef0b7139edc5c39b59b919c",
+      "_winjob.py": "cf59442f6c59f4d3cae76155c2676a2c1d3e92565f2476d04ce920ee17ce9d68",
+      "corpus.py": "ad159c7a79ee7d60e210eae1d01177517e3647c62d03b9a8b040dce033a61dbd",
+      "fuzz.py": "5bc47d8949556c190b01630da5f86f44713ae377fddd612bb13bb48ad2284aab",
+      "runner.py": "438a747612c4d9bd92a67e4c10b20724daf6342e4236ce3d40e5ac784be5e083",
+      "worker.py": "795ca12834ce81b9b34ea1f9b226391634f996276f48590e5895fc07ca56af89"
+    }
+  },
+  "limits": {
+    "wall_seconds": 10,
+    "cpu_seconds": 5,
+    "memory_mib": 512,
+    "output_mib": 64
+  },
+  "adapter": null,
+  "corpus": false
+}

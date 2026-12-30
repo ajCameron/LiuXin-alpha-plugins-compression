@@ -1,0 +1,11 @@
+{
+  "file": "liuxin_alpha_plugins-0.2.0-py3-none-any.whl",
+  "sha256": "cebd72948eeb72f0efe6ad88b0af224d78bef563ee46462c1fa00fff7c950927",
+  "name": "liuxin-alpha-plugins",
+  "version": "0.2.0",
+  "source_repository": "https://github.com/ajCameron/LiuXin-alpha-plugins",
+  "source_base_commit": "2bf9c6a0e299b3260a369019d8850f0c79f48ec4",
+  "provenance": "Unreleased local extraction build supplied by the adjacent SDK workspace. Includes uncommitted SDK extraction changes; base commit alone cannot reproduce this wheel. Wheel SHA-256 is the exact CI dependency identity.",
+  "license": "GPL-3.0-only",
+  "purpose": "CI and test dependency only; never shipped inside plugin distributions."
+}

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liuxin-alpha-plugins-compression"
+version = "0.1.0"
+description = "Archive and compression adapters for the LiuXin-alpha plugin SDK"
+readme = "README.md"
+requires-python = ">=3.14"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+dependencies = ["liuxin-alpha-plugins>=0.2.0,<0.3"]
+
+[project.optional-dependencies]
+iso = ["pycdlib>=1.23,<2"]
+rar = ["rarfile>=4.5,<5", "cryptography>=46"]
+7z = ["py7zr>=1.1.4,<2"]
+all = ["pycdlib>=1.23,<2", "rarfile>=4.5,<5", "cryptography>=46", "py7zr>=1.1.4,<2"]
+test = ["pytest>=8", "pycdlib>=1.23,<2", "hypothesis>=6.150,<7", "rarfile>=4.5,<5", "cryptography>=46", "py7zr>=1.1.4,<2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+liuxin_alpha_plugins_compression = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["hostile: bounded subprocess tests of potentially expensive malformed inputs"]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
