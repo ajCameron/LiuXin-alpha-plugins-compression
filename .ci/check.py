@@ -1,14 +1,15 @@
 """Source and installed-wheel checks shared by all native CI operating systems."""
 
 import os
-import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
+from liuxin_testing import run_process
+
 
 def run(*args, env=None):
-    subprocess.run([sys.executable, *args], check=True, env=env)
+    run_process([sys.executable, *args], check=True, env=env)
 
 
 root = Path(__file__).resolve().parents[1]
