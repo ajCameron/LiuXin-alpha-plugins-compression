@@ -1,0 +1,36 @@
+{
+  "source": "https://github.com/markokr/rarfile/tree/v4.5/test/files",
+  "license": "ISC; see LICENSE",
+  "password": "password",
+  "sha256": {
+    "rar3-comment-plain.rar": "224a3f0aacab5cbb140b72dde616280a871589f251b9147bdb55b49651661813",
+    "rar3-solid.rar": "0944932546b994f282cdb3ac724112c312d406b4c1aecfe1eaf9e734e8f96aa2",
+    "rar3-comment-hpsw.rar": "29c61403d1e7cec0b15eb7e33cfa217cebd56bf1a4a78a2642715eca474350b2",
+    "rar3-comment-psw.rar": "ffb9b41571ac4d56ebf9a5ce5323740ea6150d66823b66abf7566f8dd2639803",
+    "rar5-crc.rar": "9e42359428fe8d6c364536a3fe2ff4b705b4af63dfe0f56bd5cac8d042abd803",
+    "rar5-solid.rar": "d97d23b2edee9a7daa49e45015ea72aa3f162efeb0abaf559740ab797276203b",
+    "rar5-hpsw.rar": "9aff93dfd85b1e44daeef233105831999a2076299997b7790e1cf1fd557a4457",
+    "rar5-psw.rar": "b6840e95152a1c3b5acd736dc34f988509866f04158b67da1b5a29e166a31355",
+    "rar5-psw-blake.rar": "6f6914979dfdc56b323f362f8fbead9ab70105b5f8590b7d3a6fa3a7cdd9540c",
+    "rar3-old.rar": "57f57c2d61f4a6b437cbb38fbabecb42e6f826b5d3ce952d6e74cbbc7d5dcd71",
+    "rar3-old.r00": "f0741e5cba62f81280136d841318af1a448c1d446d931c34039d0b4c834dab42",
+    "rar3-old.r01": "c0bd5bf9d02916b2aa23661e1448833bab3e96cc244189ae3ffdba9909d6d9a5",
+    "unicode.rar": "1d1d25ff7e1a4190055bda32a771a4a5e282ddd8078ce730ca44c45befcec176",
+    "unicode2.rar": "9d8b70b6513e4407f4b5186e1a18e5c1ebded147020e56168e413c8d2efb789d",
+    "rar5-hlink.rar": "c7c2db6fb021e89198da80d4b903d4a46b692c2f31fec64cb53c7e37af7a51f4",
+    "rar3-symlink-unix.rar": "146d979ca2a659e74712a8b259a47d198af8e94f95f94599ad7d31f0f0bb2a14",
+    "rar5-symlink-unix.rar": "681bc8238f2085f99737a0c41a5595096863bb460075e3cf70cba0f7709aa9b7",
+    "rar5-symlink-win.rar": "f10df8bc1e2cf07a7ef127627e5cc526a872f97bbfc1c14145bbe8aececdabe0",
+    "rar5-evil-symlink-traversal.rar": "d94f084727eee41903d8292b0b89266014862a8436eb95d75c501a2882c0def1",
+    "rar3-vols.part1.rar": "5a89fe55b4d9d32882544bd1d9b6f46134c80aa52939129b2b5de673dfbeb9c8",
+    "rar3-vols.part2.rar": "abbe9191d7a8e0b165b6af24784cd5541b0de4cfb9c252fbe6def46fb5a9619f",
+    "rar3-vols.part3.rar": "3ef3d6ba040b47d9f89210cb877fcf20166bf2b6299361459b5466248fb722be",
+    "rar5-vols.part1.rar": "c997e965ad319646e3bead59b372a9bd87459aa471c8bc8ad02267d43e328c2f",
+    "rar5-vols.part2.rar": "484343c1ca19e1eac8103946f1c0e7746d6df5d995f8f55395f03786ad34e709",
+    "rar5-vols.part3.rar": "0b117cf1cb7b46877124d5f07ebc45580b4a5feadc24f5578196036a32c9eadc",
+    "truncated-encryption-iv.rar": "3580da6934d2608fe7afb4a64b771c4675942c3df689dfd83937ce8295f640ee"
+  },
+  "derived": {
+    "truncated-encryption-iv.rar": "Bounded mutation of upstream rar5-hpsw.rar; missing CBC IV regression."
+  }
+}

@@ -1,0 +1,80 @@
+name: Archive security
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      campaign:
+        description: Mutation campaign per adapter and operating system
+        type: choice
+        options: [soak, long]
+        default: soak
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  regression:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install pinned test ownership helper
+        uses: ./.github/actions/testing-helper
+        with:
+          revision: af5c63bef06d480c896d8176db50679a0001ccf8
+      - run: python .ci/install_sdk.py
+      - run: python .ci/install_decoders.py
+      - run: python -m pip install ".[test]" build ruff==0.16.5
+      - run: python -m ruff check src tests security .ci
+      - run: python -m ruff format --check src tests security .ci
+      - run: python -m liuxin_testing run -- python .ci/check.py
+      - name: Bounded mutation smoke
+        run: python -m liuxin_testing run -- python -m security.fuzz --iterations 100 --output security-results/smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: security-${{ matrix.os }}
+          path: security-results/
+
+  campaign:
+    if: github.event_name == 'workflow_dispatch'
+    needs: regression
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+        adapter: [zip, tar, gzip, bzip2, xz, zstd, iso, rar, 7z]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Install pinned test ownership helper
+        uses: ./.github/actions/testing-helper
+        with:
+          revision: af5c63bef06d480c896d8176db50679a0001ccf8
+      - run: python .ci/install_sdk.py
+      - run: python .ci/install_decoders.py
+      - run: python -m pip install ".[test]"
+      - name: Sustained mutations with bounded failure minimization
+        run: python -m liuxin_testing run -- python -m security.fuzz --adapter ${{ matrix.adapter }} --seconds ${{ inputs.campaign == 'long' && '7200' || '1800' }} --minimize --output security-results/${{ matrix.adapter }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: campaign-${{ matrix.os }}-${{ matrix.adapter }}
+          path: security-results/

@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-16",
+  "wheel": {
+    "file": "liuxin_alpha_plugins_compression-0.1.0-py3-none-any.whl",
+    "sha256": "3162b0d2910723dfe0a1de43217a486fbfbdeaedc28dc983af165727d4e36ad8"
+  },
+  "sdk_snapshot_sha256": "cebd72948eeb72f0efe6ad88b0af224d78bef563ee46462c1fa00fff7c950927",
+  "linux": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 5,
+    "tests": 392,
+    "time": 62.239,
+    "timestamp": "2026-12-16T01:19:53.108476+00:00",
+    "passed": 387
+  },
+  "implementation_sha256": {
+    "__init__.py": "c1beefb14d365db0e66ea045f7de8c25195437af0cdcb0c4d61e1689d2516e2e",
+    "_extraction.py": "1957dd21daf9aaefac85cb8a7bc7ea74a65d248b76c78030301d1994d3f24767",
+    "_iso_guard.py": "7a89feb33c62d982f0a6c0ab034936f5afe5de5c7651f3bb035849cfea7022a7",
+    "_paths.py": "3d35b1a5d06d49c31deb58d1324efb00ff164d0d514038af77386a8f2d06ee81",
+    "_windows.py": "c88c79c6d3d2e8d256ceb7a6b563895eca1bb70c1e015d52dbd6b611b7622739",
+    "common.py": "74e0520fa9825b1ff141b5c82cfbf33eca0a7bc9a463e68ff94069cd0421c183",
+    "iso.py": "ee2fab61203b835799198ecac241bcda592d531ae3bbf41502446c4ae2bcd179",
+    "models.py": "44f9a3afd28c1da4e0061a3402aec989053e78fd0d066dfb1063bae2eb9e322a",
+    "streams.py": "ab4eecfe05cee1e149ed7f4561106afbc279ca3a93f150f791f8ed825d6f2596",
+    "tar.py": "0727cc3331110dbbc2cb5cf71ba1bc2b675a2b8195367b72a2b0c18de14702c0",
+    "zip.py": "c245811f311bf22b8e88e9b4b16d09441d82029d6fedcfb575cfdc73ebaf9eea"
+  },
+  "pending": [
+    "macOS native CI",
+    "30-minute soak matrix",
+    "2-hour long campaign matrix"
+  ],
+  "windows": {
+    "errors": 0,
+    "failures": 0,
+    "skipped": 8,
+    "tests": 392,
+    "time": 99.509,
+    "timestamp": "2026-12-16T01:21:20.736112+00:00",
+    "passed": 384
+  },
+  "checks": {
+    "ruff_check": "passed",
+    "ruff_format": "passed",
+    "wheel_modules_match_source": true,
+    "sdk_snapshot_digest": "verified"
+  },
+  "additional_probe_checks": {
+    "linux": "3 passed after gradual memory-probe refinement",
+    "windows": "1 memory-probe test passed after refinement"
+  },
+  "final_windows_smoke": {
+    "cases": 100,
+    "findings": 0,
+    "all_module_hashes_match_final_wheel": true
+  }
+}
